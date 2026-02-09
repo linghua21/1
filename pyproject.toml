@@ -1,0 +1,15 @@
+[project]
+name = "scan-control"
+version = "0.1.0"
+description = "Control Keithley 6221 and 2182A for scanning workflows."
+readme = "README.md"
+requires-python = ">=3.9"
+dependencies = ["pyvisa>=1.13.0"]
+
+[project.scripts]
+scan-control = "scan_control.cli:main"
+scan-control-gui = "scan_control.gui:main"
+
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
